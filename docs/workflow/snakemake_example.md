@@ -2,12 +2,14 @@
 
 ```python
 # Snakefile
-rule all:
+
+    rule all:
     input:
         expand("results/fastqc/{sample}_1_fastqc.html", sample=SAMPLES),
         expand("results/fastqc/{sample}_2_fastqc.html", sample=SAMPLES)
-        
-rule fastqc:
+
+
+    rule fastqc:
     input:
         R1 = "../data/{sample}_1.fastq.gz",
         R2 = "../data/{sample}_2.fastq.gz"

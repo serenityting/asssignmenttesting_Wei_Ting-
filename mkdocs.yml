@@ -12,7 +12,6 @@ nav:
       - Functions: functions.md
   - Workflow:
       - Introduction: workflow/introduction.md
-      - Workflow Steps: workflow/steps.md
       - Snakemake Example: workflow/snakemake_example.md
       - Workflow Diagram: workflow/diagrams.md
       - Reproducibility & Environments: workflow/environments.md
