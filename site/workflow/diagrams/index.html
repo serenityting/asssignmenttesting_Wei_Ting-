@@ -74,10 +74,6 @@
 </li>
                                     
 <li>
-    <a href="../steps.md" class="dropdown-item">Workflow Steps</a>
-</li>
-                                    
-<li>
     <a href="../snakemake_example/" class="dropdown-item">Snakemake Example</a>
 </li>
                                     
@@ -135,11 +131,6 @@
               <ul class="nav flex-column">
               </ul>
             </li>
-            
-            <li class="nav-item" data-bs-level="1"><a href="#workflow-visualization" class="nav-link">Workflow Visualization</a>
-              <ul class="nav flex-column">
-              </ul>
-            </li>
         </ul>
     </div>
 </div></div>
@@ -148,9 +139,12 @@
 <h1 id="workflow-dag-and-visualizations">Workflow DAG and Visualizations</h1>
 <p>Use the following commands to visualize your workflow:</p>
 <p>```bash
-snakemake --dag | dot -Tpng &gt; dag.png
-snakemake --rulegraph | dot -Tpng &gt; rulegraph.png
-snakemake --filegraph | dot -Tpng &gt; filegraph.png</p>
+snakemake --dag | dot -Tpng &gt; dag.png</p>
+<p><img alt="Workflow DAG" src="../dag.png" /></p>
+<p>snakemake --rulegraph | dot -Tpng &gt; rulegraph.png</p>
+<p><img alt="Rule Graph" src="../rulegraph.png" /></p>
+<p>snakemake --filegraph | dot -Tpng &gt; filegraph.png</p>
+<p><img alt="File Graph" src="../filegraph.png" /></p>
 <h3 id="important-points">Important points:</h3>
 <ul>
 <li>The <strong>```bash</strong> must be on a line <strong>by itself</strong>.</li>
@@ -166,18 +160,12 @@ snakemake --filegraph | dot -Tpng &gt; filegraph.png</p>
 snakemake --dag | dot -Tpng &gt; dag.png
 snakemake --rulegraph | dot -Tpng &gt; rulegraph.png
 snakemake --filegraph | dot -Tpng &gt; filegraph.png</p>
-<h1 id="workflow-visualization">Workflow Visualization</h1>
-<p>Below are the generated workflow diagrams:</p>
-<p><img alt="Workflow DAG" src="dag.png" /></p>
-<p><img alt="Rule Graph" src="rulegraph.png" /></p>
-<p><img alt="File Graph" src="filegraph.png" /></p>
 <h3 id="final-tip">Final tip:</h3>
 <ul>
 <li>Make sure <strong>no extra indentation</strong> exists before the backticks.</li>
 <li>Ensure <strong>the backticks are on their own lines</strong>.</li>
 </ul>
-<hr />
-<p>If you copy and paste this into your markdown file, it should display correctly with syntax highlighting and the commands properly formatted. Would you like me to prepare the entire section for you?</p></div>
+<hr /></div>
             </div>
         </div>
 
