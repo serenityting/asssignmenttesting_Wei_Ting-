@@ -47,3 +47,4 @@ snakemake --filegraph | dot -Tpng > filegraph.png
 
 ---
 
+ 

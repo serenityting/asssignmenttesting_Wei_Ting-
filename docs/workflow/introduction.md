@@ -39,7 +39,7 @@ The pipeline consists of the following core steps:
 
 Here's a simplified example of a Snakefile illustrating the core workflow:
 
-```python
+```
 
 
 # Define all target files
@@ -59,4 +59,4 @@ Here's a simplified example of a Snakefile illustrating the core workflow:
     threads: 2
     conda: "envs/fastqc.yaml"
     shell: "fastqc {input.R1} {input.R2} -o results/fastqc/ -t {threads}" 
-    
+     ```

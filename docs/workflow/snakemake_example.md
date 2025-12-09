@@ -20,3 +20,4 @@
     conda: "envs/fastqc.yaml"
     shell:
         "fastqc {input.R1} {input.R2} -o results/fastqc/ -t {threads}"
+        ```
